@@ -1,0 +1,28 @@
+{
+    "name": "procesar_pagos",
+    "version": "1.0.0",
+    "description": "Cloud Function to pay invoices.",
+    "main": "index.js",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "google-cloud-functions",
+        "invoices",
+        "payments"
+    ],
+    "author": "Rimtel S.A.S",
+    "license": "ISC",
+    "dependencies": {
+        "@google-cloud/functions-framework": "^3.4.0",
+        "axios": "^1.7.9",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.2.1",
+        "googleapis": "^170.0.0"
+    }
+}
